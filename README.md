@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hey, I'm Oshiya 👋
 
-<!--
-**oshiya0404/oshiya0404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science @ York University (Graduating 2026)  
+💻 **Former Applications Programmer Analyst @ Government of Ontario**  
+☁️ **Events Management Lead & Senior Advisor @ AWS Cloud Club @ York**  
+🚀 **Interested in Software Engineering, Full Stack Development, and AI/ML Engineering**  
 
-Here are some ideas to get you started:
+💡 Experience building and delivering **production-level web applications** in Agile environments  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning: Docker, PostgreSQL, and Machine Learning fundamentals  
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**  
+Java · Python · JavaScript  
+
+**Frontend**  
+React · AngularJS · HTML · CSS · Bootstrap  
+
+**Backend**  
+Node.js (Express) · REST APIs  
+
+**Databases**  
+PostgreSQL (learning) · MySQL · Oracle  
+
+**Mobile & Other**  
+Flutter · Android Studio  
+
+**Tools & DevOps**  
+Git · Maven · Docker (learning) · Firebase · Jira · Confluence  
+
+**AI / ML**  
+NumPy · Pandas · Scikit-learn (learning)  
+
+---
+
+## 📫 Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/oshiya-brahmbhatt-321167256">
+    <img src="https://img.shields.io/badge/LinkedIn-Oshiya%20Brahmbhatt-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:oshiya0404@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
+
