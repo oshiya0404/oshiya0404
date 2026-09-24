@@ -1,6 +1,6 @@
 # Hey, I'm Oshiya 👋
 
-🎓 Honours Computer Science @ York University (Expected Apr 2027)  
+🎓 Honours Computer Science @ York University (Expected 2027)  
 💻 Software Developer Intern @ Pheneex Solutions Inc.  
 🏛️ Former Applications Programmer Analyst @ Government of Ontario  
 ☁️ Senior Advisor & Event Management Lead @ AWS Cloud Club, York University  
